@@ -2,21 +2,32 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <!-- Page title displayed in the browser tab -->
     <title>Survey Form</title>
   </head>
 
   <body>
+    <!-- Main heading of the survey page -->
     <h1 id="title">freeCodeCamp Survey Form</h1>
+    <!-- Short description or explanation of the survey -->
     <p id="description">Thank you for taking the time to help us improve the platform.</p>
 
+    <!-- Survey form starts here -->
     <form id="survey-form" action="">
+      
+      <!-- Name input field with corresponding label -->
       <label for="name" id="name-label">Name:</label>
       <input type="text" id="name" placeholder="Enter your name" required><br>
+
+      <!-- Email input field with corresponding label -->
       <label for="email" id="email-label">Email:</label>
       <input type="email" id="email" placeholder="Enter your email" required><br>
+
+      <!-- Age input field (optional) with min and max validation -->
       <label for="number" id="number-label">Age (optional):</label>
       <input type="number" id="number" min="0" max="200" placeholder="Age"/><br><br>
 
+      <!-- Dropdown to select current role -->
       <label for="dropdown">Which option best describes your current role?</label><br>
       <select id="dropdown">
         <option value="">Select your current role</option>
@@ -27,16 +38,20 @@
         <option value="other">Other</option>
       </select><br><br>
 
+      <!-- Radio buttons to recommend freeCodeCamp -->
       <fieldset>
         <legend>Would you recommend freeCodeCamp to a friend?</legend><br>
         <input type="radio" id="definitely" name="recommend" value="definitely" required>
         <label for="definitely">Definitely</label>
+
         <input type="radio" id="maybe" name="recommend" value="maybe">
         <label for="maybe">Maybe</label>
+
         <input type="radio" id="not-sure" name="recommend" value="not_sure">
         <label for="not-sure">Not Sure</label>
       </fieldset><br>
 
+      <!-- Dropdown to select favorite feature of freeCodeCamp -->
       <label for="feature-dropdown">What is your favorite feature of freeCodeCamp?</label><br>
       <select id="feature-dropdown">
         <option value="">Select an option</option>
@@ -47,35 +62,48 @@
         <option value="other">Other</option>
       </select><br><br>
 
+      <!-- Checkboxes to select multiple features for improvement -->
       <fieldset>
         <legend>What would you like to see improved? (Check all that apply):</legend>
         <input type="checkbox" id="front" name="features[]" value="front" required>
         <label for="front">Front-End Projects</label>
+
         <input type="checkbox" id="back" name="features[]" value="back">
         <label for="back">Back-End Projects</label>
+
         <input type="checkbox" id="data-visual" name="features[]" value="data_visual">
         <label for="data-visual">Data Visualization</label>
+
         <input type="checkbox" id="challenges" name="features[]" value="challenges">
         <label for="challenges">Challenges</label>
+
         <input type="checkbox" id="open" name="features[]" value="open">
         <label for="open">Open Source</label>
+
         <input type="checkbox" id="community" name="features[]" value="community">
         <label for="community">Community</label>
+
         <input type="checkbox" id="gitter" name="features[]" value="gitter">
         <label for="gitter">Gitter Help Rooms</label>
+
         <input type="checkbox" id="videos" name="features[]" value="videos">
         <label for="videos">Videos</label>
+
         <input type="checkbox" id="meetups" name="features[]" value="meetups">
         <label for="meetups">City Meetups</label>
+
         <input type="checkbox" id="forum" name="features[]" value="forum">
         <label for="forum">Wiki Forum</label>
+
         <input type="checkbox" id="courses" name="features[]" value="courses">
         <label for="courses">Additional Courses</label>
       </fieldset><br>
 
+      <!-- Textarea for additional comments -->
       <label for="comments">Any comments or suggestions?</label><br>
       <textarea id="comments" name="comments" placeholder="Enter your comments here"></textarea><br><br>
 
+      <!-- Submit button for the form -->
       <button type="submit" id="submit">Submit</button>
     </form>
   </body>
